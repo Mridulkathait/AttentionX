@@ -1,24 +1,20 @@
 # AttentionX: AI Viral Clip Engine
 
-AttentionX is an automated content repurposing engine that converts long-form videos into short, vertical, captioned clips.
+AttentionX is an AI-powered system that converts long videos into short viral clips automatically.
 
 ## Features
-- Upload long videos
-- Auto transcription with timestamps
-- Viral Score for clip ranking
-- Smart face-centered vertical cropping
-- Caption overlays and hook text
-- Downloadable reel-style clips
+
+* Automatic transcription using AI
+* Viral score-based clip selection
+* Vertical video generation
+* Caption overlay
 
 ## Tech Stack
-- Streamlit
-- Whisper
-- MoviePy
-- OpenCV
-- Librosa
-- MediaPipe
 
-## How to Run
-```bash
-pip install -r requirements.txt
-streamlit run app.py
+* Whisper
+* MoviePy
+* Streamlit
+
+## Demo Video
+
+https://drive.google.com/file/d/1hPaAA451IHNoq4rO8HzBRQhdsMCJUQ4m/view?usp=sharing
