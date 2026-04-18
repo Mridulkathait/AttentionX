@@ -17,4 +17,4 @@ AttentionX is an AI-powered system that converts long videos into short viral cl
 
 ## Demo Video
 
-https://drive.google.com/file/d/1hPaAA451IHNoq4rO8HzBRQhdsMCJUQ4m/view?usp=sharing
+https://drive.google.com/file/d/1Y0ATQbspREx0QfdxQYkJQAqhATLTzmfT/view
